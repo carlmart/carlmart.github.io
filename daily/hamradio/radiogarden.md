@@ -17,6 +17,8 @@ Work in Progress!
  - [ Paris France Crooner ](https://radio.garden/listen/crooner-radio/OSwlN53V)
  - [ Seville-Spain Flamenco ](https://radio.garden/listen/canal-flamenco-radio/n7r8a3B7) 
  - [ Istanbul Turkey  Turk](https://radio.garden/listen/istanbul-un-sesi-fm-91-8/JoAbgkP8)
+ - [ French Nostalgic ](https://radio.garden/listen/nostalgie-chansons-francaises/7F4702xG)
+ - [ Christmas ](https://radio.garden/listen/christmas-fm-classics/IMZNJ-At)
 
 ### Northern Europe - Norway Sweden Denmark Finland Iceland + Estonia Latvia Lihtuania
  - [ Oslo Norway Folk ](https://radio.garden/listen/nrk-folkemusikk/skmhAafO)

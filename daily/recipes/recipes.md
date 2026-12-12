@@ -103,3 +103,5 @@ Time | Temp | Notes
 
 ### Random Links
  - [ Wild Rice vs Brown Rice ](https://avzri.com/which-is-healthier-brown-rice-or-wild-rice)
+ - [ grey-poupon.md ](grey-poupon.md)
+ - [  quiche.md ](quiche.md))
