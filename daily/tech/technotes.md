@@ -13,13 +13,14 @@ about:support    - displays current browser profile
 about:addons     - all your addons
 about:config     - caution 
 ```
- - [ markdown viewer for android ](https://addons.mozilla.org/en-US/firefox/addon/markdown-viewer-webext/)
+ - [markdown viewer for android ](https://addons.mozilla.org/en-US/firefox/addon/markdown-viewer-webext/)
  - [markdown viewer - first! ](https://addons.mozilla.org/en-US/firefox/addon/markdown-viewer-chrome/)
  - [uBlock filters ublock.md ](ublock.md)
  - [website-to-markdown 4 chrome](https://chromewebstore.google.com/detail/website-to-markdown/gkdeknibhnogcjjegnamlhibnhpdbbei)
  - [website-to-markdown 4 firefox](https://addons.mozilla.org/en-US/firefox/addon/page-to-markdown/)
  - [Google maps   ](https://addons.mozilla.org/en-US/firefox/addon/route-with-google-maps/)
  - [Firefox:selective bookmarks export tool ](https://addons.mozilla.org/en-US/firefox/addon/bookmarks-export-tool/)
+ - [Video AutoPLay stopper ](https://chromewebstore.google.com/detail/video-autoplay-stopper/aepkgcmgakoadponbfhgphblanooafcn)
  - [new tab override - open your page ](https://addons.mozilla.org/en-US/firefox/addon/new-tab-override/)
  - [fbpurity Facebook blocks ](https://www.fbpurity.com/install.htm)
  - [facebook container ](https://addons.mozilla.org/en-US/firefox/addon/facebook-container/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search)
