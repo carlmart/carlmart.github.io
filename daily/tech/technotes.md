@@ -19,6 +19,7 @@ about:config     - caution
  - [website-to-markdown 4 chrome](https://chromewebstore.google.com/detail/website-to-markdown/gkdeknibhnogcjjegnamlhibnhpdbbei)
  - [website-to-markdown 4 firefox](https://addons.mozilla.org/en-US/firefox/addon/page-to-markdown/)
  - [Google maps   ](https://addons.mozilla.org/en-US/firefox/addon/route-with-google-maps/)
+ - [JustTheLinks](https://www.eff.org/pages/just-links)
  - [Firefox:selective bookmarks export tool ](https://addons.mozilla.org/en-US/firefox/addon/bookmarks-export-tool/)
  - [Video AutoPLay stopper ](https://chromewebstore.google.com/detail/video-autoplay-stopper/aepkgcmgakoadponbfhgphblanooafcn)
  - [new tab override - open your page ](https://addons.mozilla.org/en-US/firefox/addon/new-tab-override/)

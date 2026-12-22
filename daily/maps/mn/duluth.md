@@ -27,6 +27,9 @@
  - [ Duluth Makerspace ](https://www.duluthmakerspace.com/our-workshop/)
 
 <small>
+
+[ Canal Park Map ](https://www.google.com/maps/place/MN+Power+Plaza/@46.7871776,-92.1000534,17z/data=!4m15!1m8!3m7!1s0x52ae52eb33b311c7:0x30eb1913b30b1eb7!2sCanal+Park,+Duluth,+MN+55802!3b1!8m2!3d46.783164!4d-92.0950821!16zL20vMDhyZHIy!3m5!1s0x52ae529569391155:0xbb4beb0753c46bc!8m2!3d46.7864779!4d-92.0981527!16s%2Fg%2F11b6j713_t?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D)
+
 <img  src="img/duluthneighborhoods-color.png" alt="altimg" style="width: 96%; height: auto;" >3 </img></br>
 
 
