@@ -20,6 +20,9 @@
  - [ Mama T’s Specials Superior ](https://mamatssmokineats.com/) 
  - [ Sara's Table ](https://www.astccc.net/menus/)
 
+### Meat Markets
+ - [ Stokkes Meat Market 4942 Jean Duluth Rd. ](https://stokkesmeatmarket.com/specials)
+ 
 ### Places to Visit
  - [ Temple Israel ](https://www.jewishduluth.org/)
  - [ Duluth folkschool classes ](https://duluthfolkschool.org/events/category/classes/)
