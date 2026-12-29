@@ -18,6 +18,9 @@
  - [ Ginger and Red Date tea ](https://www.youtube.com/watch?v=PT5mVfIgTe4)
  - [ Date Seed Coffee ](https://www.youtube.com/watch?v=N5yCuLfZez4)
 
+ ### Vegetarian
+ - [ Oatmeal Burgers ](https://www.quakeroats.com/cooking-and-recipes/oatmeal-veggie-burgers)
+
 ## Meats
  - [ Real Barbacoa - Cachete and Tongue ](https://www.youtube.com/watch?v=TVbBZF33ApU)
  - [ Slow cooked Beef Barbacoa](https://www.youtube.com/watch?v=c0g1M9MQZnk)
