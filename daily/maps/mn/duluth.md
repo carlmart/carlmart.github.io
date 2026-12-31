@@ -23,17 +23,21 @@
  - [ Duluth Grill 118 S 27th Ave W, Duluth, MN 55806](http://www.duluthgrill.com/)
  - [ Mama T’s Specials Superior ](https://mamatssmokineats.com/) 
  - [ Sara's Table ](https://www.astccc.net/menus/)
-
-### Meat Markets
  - [ Stokkes Meat Market 4942 Jean Duluth Rd. ](https://stokkesmeatmarket.com/specials)
  
-### Places to Visit
+### Entertainment
  - [ Trailfitters - trails ](https://trailfitters.com/current-trail-challenge/)
+ - [ Chester Park - by UMD](https://www.google.com/maps/place/Chester+Park,+Duluth,+MN/@46.8146057,-92.0946765,15z/data=!3m1!4b1!4m6!3m5!1s0x52afad312ae886f1:0x3366a05affc13bbe!8m2!3d46.8135101!4d-92.0907824!16s%2Fm%2F02ppg44?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D)
+ - [ Hawk Ridge Bird Observatory map ](https://www.google.com/maps/place/3980+E+Skyline+Pkwy,+Duluth,+MN+55804/@46.841131,-92.1198579,12z/data=!4m6!3m5!1s0x52afac8162426383:0xfa6b6407d9203000!8m2!3d46.8411274!4d-92.0414516!16s%2Fg%2F11nhfc5fy5?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D)
+ - [ Duluth folkschool classes ](https://duluthfolkschool.org/events/category/classes/)
+ - [ Northern Exposure Art classes ](https://northernexposureart.com/)
+ - [ Duluth Makerspace ](https://www.duluthmakerspace.com/our-workshop/)
+ - [ Duluth Sailing Association](https://sailingforall.org/)
+ - [ Duluth Yacht Club ](https://duluthyachtclub.com/)
  - [ Temple Israel ](https://www.jewishduluth.org/)
  - [ Greek Orthodox ](https://www.12holyapostles.org/)
- - [ Duluth folkschool classes ](https://duluthfolkschool.org/events/category/classes/)
- - [ Hawk Ridge Bird Observatory map ](https://www.google.com/maps/place/3980+E+Skyline+Pkwy,+Duluth,+MN+55804/@46.841131,-92.1198579,12z/data=!4m6!3m5!1s0x52afac8162426383:0xfa6b6407d9203000!8m2!3d46.8411274!4d-92.0414516!16s%2Fg%2F11nhfc5fy5?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D)
- - [ Duluth Makerspace ](https://www.duluthmakerspace.com/our-workshop/)
+ - [ Lake Superior Freethinkers ](https://lsfreethinkers.org/what-to-expect/)
+
 
 ### Plants Gardens
  - [ Growing Duluth Greenhouse ]()
